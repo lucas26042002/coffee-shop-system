@@ -1,0 +1,14 @@
+# Requirements para Coffee Shop App
+
+# Core
+streamlit>=1.28.0
+requests>=2.31.0
+pandas>=2.0.0
+
+# Opcional para melhor UX
+plotly>=5.17.0
+altair>=5.0.0
+
+# Para rodar junto com a API
+uvicorn>=0.23.0
+fastapi>=0.104.0
